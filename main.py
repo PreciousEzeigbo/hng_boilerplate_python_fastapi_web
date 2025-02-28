@@ -23,6 +23,8 @@ from api.utils.settings import settings
 from scripts.populate_db import populate_roles_and_permissions
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     '''Lifespan function'''
